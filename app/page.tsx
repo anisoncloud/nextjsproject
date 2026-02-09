@@ -5,6 +5,9 @@ export default function Home() {
   return (
     <div className={styles.page}>
       <main className={styles.main}>
+        <h1 className="text-4xl font-bold text-green-600">
+      Tailwind OK
+    </h1>
         <Image
           className={styles.logo}
           src="/next.svg"
